@@ -1,6 +1,7 @@
 {
-  "version": "0.2.1",
-  "file": "oilers-scoreboard-0.2.1.bin",
-  "size": 4049408,
-  "sha256": "9e3d5b34acd4f4658c2ce86d62dea7d2abe4a93d9788882ca9d62bfdfa803d64"
+  "version": "0.2.3",
+  "file": "oilers-scoreboard-0.2.3.bin",
+  "size": 4210656,
+  "sha256": "44a6315c8c5a7cfa1e1f6233ca58568a105bae3e59fd2ddac7178ae9ec02fde3",
+  "install_now": true
 }
